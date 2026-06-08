@@ -1,0 +1,29 @@
+### Index local paper JSON files
+POST http://localhost:8082/index
+
+### Semantic search
+POST http://localhost:8082/search
+Content-Type: application/json
+
+{
+  "query": "paper that tackles code search behaviors",
+  "topK": 5
+}
+
+### RAG with OpenAI
+POST http://localhost:8082/rag/openai
+Content-Type: application/json
+
+{
+  "query": "What solutions do FSE 2025 papers propose for improving code search?",
+  "topK": 5
+}
+
+### Paper count
+GET http://localhost:8082/papers/count
+
+### Vector store status
+GET http://localhost:8082/vector-store/status
+
+### Configured models
+GET http://localhost:8082/models

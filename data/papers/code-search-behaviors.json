@@ -1,0 +1,26 @@
+{
+  "title": "10 years later: revisiting how developers search for code",
+  "url": "https://conf.researchr.org/details/fse-2025/fse-2025-research-papers/113/10-years-later-revisiting-how-developers-search-for-code",
+  "abstract": "Code search is an integral part of a developer's workflow.",
+  "authors": [
+    {
+      "name": "Kathryn Stolee",
+      "affiliation": "North Carolina State University, United States"
+    }
+  ],
+  "presentation": "Mon 23 Jun 2025 14:00 - 14:20 at Cosmos 3D",
+  "session": "Research Papers",
+  "keywords": [
+    "code search",
+    "developer workflow",
+    "software engineering"
+  ],
+  "domain": "software engineering, developer tools",
+  "problem": "Understanding how developers search for code and how code search behavior has changed over time.",
+  "solution": "Revisiting and analyzing developer code search behaviors to provide updated evidence for tool builders.",
+  "results": null,
+  "conclusion": "The study aims to provide updated insights about developer code search.",
+  "tools": null,
+  "evaluation": "Empirical study comparing current developer code search practices with earlier observations.",
+  "explanation": "A small sample record for local smoke tests; replace or extend data/papers with the full FSE 2025 JSON dataset."
+}
