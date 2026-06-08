@@ -1,0 +1,39 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: fse-rag-demo
+
+  ai:
+    model:
+      embedding: ollama
+      chat: openai
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      embedding:
+        options:
+          model: ${OLLAMA_EMBEDDING_MODEL:embeddinggemma}
+
+    vectorstore:
+      chroma:
+        client:
+          host: ${CHROMA_HOST:http://localhost}
+          port: ${CHROMA_PORT:8000}
+        collection-name: ${CHROMA_COLLECTION:fse_2025_papers}
+        initialize-schema: true
+
+    openai:
+      embedding:
+        enabled: false
+      api-key: ${OPENAI_API_KEY:}
+      chat:
+        options:
+          model: ${OPENAI_MODEL:gpt-5-mini}
+          temperature: 0.2
+
+app:
+  papers:
+    path: ${PAPERS_PATH:data/papers}
+  embedding-model: ${OLLAMA_EMBEDDING_MODEL:embeddinggemma}
+  vector-store-name: ChromaDB
